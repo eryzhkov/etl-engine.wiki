@@ -1,7 +1,7 @@
 ## Общее описание
 
 * [Введение](Home)
-* [Планировщик ETL-заданий](etl scheduler service)
+* [Планировщик ETL-заданий](etl%E2%80%90scheduler%E2%80%90service)
 * [Исполнитель ETL-заданий](etl worker)
 
 ## Приложение
