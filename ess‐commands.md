@@ -4,6 +4,7 @@
 
 ```json
 {
+  "type": "commandRequest",
   "ewsId": "",
   "etlExecutionId": "",
   "etlConfiguration": {},
@@ -11,10 +12,11 @@
 }
 ```
 
-В ответ на эту команду ESS ожидает следующий ответ:
+В ответ на эту команду ESS ожидает следующий ответ в очереди worker.report-queue:
 
 ```json
 {
+  "type": "commandResponse",
   "ewsId": "",
   "response": "ACCEPTED|REJECTED",
   "reason": "",
